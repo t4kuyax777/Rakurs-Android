@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+ namespace 'photo.rakurs'
+ compileSdk 35
+ defaultConfig {
+  applicationId 'photo.rakurs'
+  minSdk 29
+  targetSdk 35
+  versionCode 8
+  versionName '6.0'
+ }
+}
+dependencies { implementation fileTree(dir: 'libs', include: ['*.jar']) }

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-label="Ракурс 6.0 — автономная камера для Android">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#293948"/><stop offset=".7" stop-color="#ee9563"/><stop offset="1" stop-color="#ffe692"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#101115"/><stop offset=".36" stop-color="#101115"/><stop offset=".75" stop-color="#101115" stop-opacity="0"/></linearGradient>
+<clipPath id="frame"><rect width="1200" height="292" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<path fill="url(#sky)" d="M0 0h1200v292H0z"/>
+<circle cx="963" cy="142" r="52" fill="#ffea98"/>
+<path fill="#9c5e52" d="M0 210L621 90 804 176 879 125 987 188 1135 92 1200 108V292H0Z"/>
+<path fill="#4a3c48" d="M0 220L565 106 657 165 765 142 952 218 1091 147 1200 171V292H0Z"/>
+<path fill="#252532" d="M0 250L655 146 773 202 815 194 959 245 1200 153V292H0Z"/>
+<path fill="#101115" d="M0 259L680 198 879 260 1076 238 1200 202V292H0Z"/>
+<rect width="1200" height="292" fill="url(#shade)"/>
+<path stroke="#ffda00" fill="none" stroke-width="4" stroke-linecap="round" d="M830 87V56Q830 48 838 48H876M1050 48H1088Q1096 48 1096 56V87M830 204V235Q830 243 838 243H876M1050 243H1088Q1096 243 1096 235V204"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="64" y="67" font-size="17" font-weight="bold" letter-spacing="3" fill="#ffda00">ВЕРСИЯ 6.0   ·   ANDROID 10+</text>
+<text x="58" y="167" font-size="96" font-weight="bold" letter-spacing="-4" fill="white">Ракурс</text>
+<text x="64" y="228" font-size="26" fill="#e1e3e7">Пейзажи и предметы · Съёмка без сети</text>
+</g></g></svg>

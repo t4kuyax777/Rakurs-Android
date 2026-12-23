@@ -1,0 +1,20 @@
+Image Quality Assessment, idealo, NIMA MobileNet aesthetic. Apache License 2.0.
+https://github.com/idealo/image-quality-assessment
+https://github.com/idealo/image-quality-assessment/blob/master/models/MobileNet/weights_mobilenet_aesthetic_0.07.hdf5
+Modified for Rakurs by converting Keras weights to a TFLite graph with FP16 weights.
+
+LiteRT 1.4.0, Google / TensorFlow Authors. Apache License 2.0.
+com.google.ai.edge.litert:litert and litert-api, Java classes and arm64-v8a JNI library.
+See LICENSE-NIMA.txt and LICENSE-TFLite.txt.
+
+SSD MobileNet V1 COCO, TensorFlow, Apache 2.0. Unmodified model renamed objects.tflite.
+https://storage.googleapis.com/download.tensorflow.org/models/tflite/task_library/object_detection/android/lite-model_ssd_mobilenet_v1_1_metadata_2.tflite
+
+EfficientDet Lite0 COCO, TensorFlow, Apache 2.0. Unmodified model renamed detail.tflite.
+https://storage.googleapis.com/download.tensorflow.org/models/tflite/task_library/object_detection/android/lite-model_efficientdet_lite0_detection_metadata_1.tflite
+
+MobileCLIP-S0, Apple, ONNX export by Xenova (2024). FP16 vision model and precomputed text vectors.
+https://huggingface.co/Xenova/mobileclip_s0/tree/042de655852afd772a6efe57e60fa84ecfa455b2
+MiDaS Small v2.1, FP16 conversion by Rakurs.
+https://github.com/isl-org/MiDaS/releases/download/v2_1/model_opt.tflite
+ONNX Runtime Android 1.20.0, Microsoft. See LICENSE-ONNX.txt and NOTICE-ORT.txt.
