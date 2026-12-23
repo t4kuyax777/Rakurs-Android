@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/t4kuyax777/Rakurs-Android/raw/main/releases/Rakurs-6.0.apk"><img src="docs/download.svg" width="260" alt="Скачать APK 6.0 · 77,5 МБ"></a>
+  <a href="https://github.com/wtfisthissht/Rakurs-Android/raw/main/releases/Rakurs-6.0.apk"><img src="docs/download.svg" width="260" alt="Скачать APK 6.0 · 77,5 МБ"></a>
 </p>
 
 <p align="center">
